@@ -1,0 +1,10 @@
+# Sensitive development files
+*-original.md
+*-sanitized.md
+credentials/
+.env
+mapping/
+
+# Only commit public logs
+!log-*.md
+!README.md
